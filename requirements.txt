@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+xlrd
+Pillow
+psycopg2-binary
+scikit-learn
